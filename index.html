@@ -1,8 +1,22 @@
 <!DOCTYPE html>
 <html xmlns = "http://www.w3.org/1999/xhtml">
-  <head> <title> New Website </title>
+  <head> <title> Multiply Calculator </title>
+  <script type="text/javascript">
+      function Multiply() {
+          var a = document.getElementById("N1").value;
+          var b = document.getElementById("N2").value;
+          document.getElementById("R").value = a * b;
+       }
+  </script>
  </head>
   <body>
-    no content for now
+    <h1>This Website will multiply the two entered numbers</h1>
+    <h2>N1 * N2 = R</h2>
+    <form action="" id="myForm">
+    <p>N1: <input type="text" name="N1" id="N1" /></p>
+    <p>N2: <input type="text" name="N2" id="N2" /></p>
+    <p>R: <input type="text" name="R" id = "R" onfocus="this.blur()"/></p>
+    <p><input type="button" value="multiply" onclick="Multiply()"/></p>
+    </form>
   </body>
 </html>
